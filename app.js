@@ -178,12 +178,7 @@
         const btn = el(
           'button',
           { type: 'button', className: 'series-link' },
-          el(
-            'span',
-            { className: 'series-link-name' },
-            el('span', { className: `series-dot dot-${key}`, 'aria-hidden': 'true' }),
-            el('span', { textContent: label }),
-          ),
+          el('span', { textContent: label }),
           el('span', { className: 'series-link-count', textContent: String(count) }),
         );
         btn.addEventListener('click', () => {
@@ -330,7 +325,6 @@
         el(
           'span',
           { className: 'plate-source' },
-          el('span', { className: `series-dot dot-${row.family}`, 'aria-hidden': 'true' }),
           el('span', {
             className: 'plate-venue' + (isJournal(row) ? ' is-journal' : ''),
             textContent: row.venue,
@@ -379,7 +373,6 @@
         const btn = el(
           'button',
           { type: 'button', className: 'filter-btn' },
-          key !== '*' ? el('span', { className: `series-dot dot-${key}`, 'aria-hidden': 'true' }) : null,
           el('span', { textContent: key === '*' ? '全部' : FAMILY_LABEL[key] }),
           el('span', { className: 'filter-count', textContent: String(count) }),
         );
@@ -669,7 +662,7 @@
         el('span', { textContent: '拖动中线对照复刻图（左）与原刊图（右）' }),
         el('span', { className: 'panel-dims', textContent: `${row.media.r.w} × ${row.media.r.h} px` }),
       ),
-      stage,
+      el('div', { className: 'curtain-canvas-wrap' }, stage),
       el(
         'div',
         { className: 'curtain-range-bar' },
@@ -742,12 +735,10 @@
     const byline = el(
       'div',
       { className: 'exhibit-byline' },
-      el(
-        'span',
-        { className: 'byline-venue' + (isJournal(row) ? ' is-journal' : '') },
-        el('span', { className: `series-dot dot-${row.family}`, 'aria-hidden': 'true' }),
-        el('span', { textContent: row.venue }),
-      ),
+      el('span', {
+        className: 'byline-venue' + (isJournal(row) ? ' is-journal' : ''),
+        textContent: row.venue,
+      }),
       el('span', { className: 'byline-sep', textContent: '·', 'aria-hidden': 'true' }),
       el('span', { textContent: figureLabel(row) }),
       el('span', { className: 'byline-sep', textContent: '·', 'aria-hidden': 'true' }),
@@ -806,12 +797,7 @@
           return b;
         }),
       );
-      tabsBar = el(
-        'div',
-        { className: 'exhibit-tabs' },
-        group,
-        el('p', { className: 'exhibit-hint', textContent: '点击任意图版进入高清缩放检视' }),
-      );
+      tabsBar = el('div', { className: 'exhibit-tabs' }, group);
     }
 
     renderExhibitStage(row, stageHost);

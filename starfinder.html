@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b0b0d" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="寻星者测试计划（Starfinder Early Access）——完形体实验室（GESTALT）面向科研人员推出的专用 Agent + Harness 闭源软件早期测试者招募。">
+  <meta property="og:title" content="寻星者测试计划 · GESTALT 早期测试者招募">
+  <meta property="og:description" content="专用科研 Agent + Harness 闭源软件，内置百图展同源可编辑科研绘图引擎。现开放首批早期测试者申请。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="media/018-t.webp">
+  <title>寻星者测试计划 · GESTALT 完形体实验室</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d1d1f'/%3E%3Cg fill='none' stroke='%23f5f5f7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolygon points='19,10 45,10 58,32 45,54 19,54 6,32' stroke-width='2.8'/%3E%3Cpath d='M32 11.5V52.5M32 24.5Q32.9 19.2 36.4 15.2M31.5 30.2C28.8 25.4 24.4 22.4 18 22M31.2 32H19.5M32.5 33.4C35.5 38.4 40 41.6 46 43M31.8 38.6Q29.8 44.2 24.6 48.2' stroke-width='2.6'/%3E%3C/g%3E%3Cpath d='M32 27.2L34 31.1L36 32L34 32.9L32 36.8L29.8 32.9L28 32L29.8 31.1Z' fill='%23f5f5f7'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="starfinder.css">
+  <script defer src="starfinder-config.js"></script>
+  <script defer src="starfinder.js"></script>
+</head>
+<body id="top" class="sf-page">
+  <a class="skip-link" href="#apply">跳至测试申请问卷</a>
+
+  <header class="mast" id="mast">
+    <div class="mast-inner">
+      <div class="wordmark">
+        <a class="brand-org" href="https://github.com/lab-GESTALT" target="_blank" rel="noopener noreferrer" aria-label="访问 lab-GESTALT GitHub 组织主页" title="访问 lab-GESTALT GitHub 主页">
+          <svg class="brand-mark" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <g class="mark-hex">
+              <polygon points="17.2,6.5 46.8,6.5 61.5,32 46.8,57.5 17.2,57.5 2.5,32" stroke-width="2.6"/>
+              <polygon points="19.6,10.6 44.4,10.6 56.7,32 44.4,53.4 19.6,53.4 7.3,32" stroke-width="1.35" opacity="0.42"/>
+            </g>
+            <g class="mark-orbit">
+              <path d="M27.4 19.3A13.5 13.5 0 0 0 27.4 44.7M36.6 19.3A13.5 13.5 0 0 1 36.6 44.7" stroke-width="1.3" opacity="0.32"/>
+            </g>
+            <g class="mark-star">
+              <path d="M32 7.5V56.5" stroke-width="2.5"/>
+              <path d="M32 23.2Q32.9 17.4 36.8 12.6" stroke-width="2.3"/>
+              <path d="M31.4 30C28.4 24.4 23.3 21.1 15.6 20.6" stroke-width="2.4"/>
+              <path d="M31.2 32H17" stroke-width="2.1"/>
+              <path d="M32.6 33.4C36 39 41.2 42.7 48.6 44.4" stroke-width="2.4"/>
+              <path d="M31.8 39.2Q29.7 45.8 23.2 50.6" stroke-width="2.3"/>
+              <path d="M32 26.2L34.3 31L36.7 32L34.3 33L32 37.8L29.2 33L27 32L29.2 31Z" fill="currentColor" stroke="none"/>
+            </g>
+          </svg>
+          <span class="brand-name">GESTALT</span>
+        </a>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <a class="brand-sub" href="./">百图展</a>
+      </div>
+
+      <nav class="mast-nav" aria-label="主导航">
+        <a href="./">返回画廊</a>
+        <a href="#vision">产品构想</a>
+        <a href="#engine">核心引擎</a>
+        <a href="#program">招募说明</a>
+        <a class="sf-nav-apply" href="#apply">申请加入</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sf-hero" aria-labelledby="sf-title">
+      <div class="sf-hero-inner">
+        <div class="sf-hero-copy">
+          <div class="sf-badge">
+            <span class="sf-badge-dot" aria-hidden="true"></span>
+            <span>STARFINDER · EARLY ACCESS</span>
+          </div>
+
+          <h1 id="sf-title">
+            <span class="title-line"><span class="title-main">寻星者</span><sup class="title-count">01</sup></span>
+            <span class="title-companion">早期测试计划 · 完形体实验室</span>
+          </h1>
+
+          <p class="sf-lead">
+            我们正在打造一款面向真实科研场景的专用 <strong>Agent + Harness</strong> 闭源软件。它并非通用对话工具，而是围绕可复现代码、独立核验回路与可编辑交付物构建的科研执行环境。
+          </p>
+          <p class="sf-lead-sub">
+            百图展中公开展出的 100 组顶刊图表，正是软件内置科研绘图引擎的阶段性实测产出。现诚邀首批一线研究者加入内测，共同打磨产品边界。
+          </p>
+
+          <div class="sf-hero-actions">
+            <a class="btn-primary" href="#apply">
+              <span>填写测试申请</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 3.5v9M4.5 9L8 12.5 11.5 9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn-ghost" href="./#collection">
+              <span>浏览 100 组实测图版</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M5 11L11 5M6.5 5H11v4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="sf-observatory" id="sf-observatory" aria-label="寻星者计划技术概览">
+          <div class="sf-obs-glow" aria-hidden="true"></div>
+          <svg class="sf-obs-grid" viewBox="0 0 480 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <pattern id="sf-dots" width="24" height="24" patternUnits="userSpaceOnUse">
+                <circle cx="12" cy="12" r="0.85" fill="rgba(255,255,255,0.16)"/>
+              </pattern>
+            </defs>
+            <rect width="480" height="420" fill="url(#sf-dots)"/>
+            <circle cx="240" cy="176" r="146" fill="none" stroke="rgba(255,255,255,0.09)" stroke-dasharray="3 5"/>
+            <circle cx="240" cy="176" r="102" fill="none" stroke="rgba(41,151,255,0.22)"/>
+            <line x1="240" y1="16" x2="240" y2="336" stroke="rgba(255,255,255,0.07)"/>
+            <line x1="60" y1="176" x2="420" y2="176" stroke="rgba(255,255,255,0.07)"/>
+            <!-- Coordinate star markers -->
+            <path d="M126 92v8M122 96h8" stroke="rgba(41,151,255,0.55)" stroke-width="1.2"/>
+            <path d="M358 118v6M355 121h6" stroke="rgba(255,255,255,0.45)" stroke-width="1.1"/>
+            <path d="M332 254v8M328 258h8" stroke="rgba(41,151,255,0.5)" stroke-width="1.2"/>
+            <circle cx="148" cy="242" r="2" fill="rgba(255,255,255,0.42)"/>
+          </svg>
+
+          <div class="sf-obs-top">
+            <span class="sf-obs-tag">LAB-GESTALT / COHORT 01</span>
+            <span class="sf-obs-status">RECRUITING</span>
+          </div>
+
+          <div class="sf-astrolabe-wrap" aria-hidden="true">
+            <svg class="sf-astrolabe" viewBox="0 0 180 180" fill="none">
+              <g class="astro-ring-outer">
+                <circle cx="90" cy="90" r="82" stroke="rgba(255,255,255,0.16)" stroke-width="1" stroke-dasharray="14 8 2 8"/>
+                <circle cx="90" cy="8" r="2.2" fill="#2997ff"/>
+              </g>
+              <g class="astro-hex" stroke="rgba(245,245,247,0.72)" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="56,31 124,31 158,90 124,149 56,149 22,90" stroke-width="1.4"/>
+                <polygon points="62,41 118,41 146,90 118,139 62,139 34,90" stroke-width="0.9" opacity="0.45"/>
+              </g>
+              <g class="astro-orbit" stroke="#2997ff" opacity="0.52">
+                <path d="M77 56A36 36 0 0 0 77 124" stroke-width="1.1"/>
+                <path d="M103 56A36 36 0 0 1 103 124" stroke-width="1.1"/>
+              </g>
+              <g class="astro-star" stroke="#f5f5f7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M90 34V146" stroke-width="1.9"/>
+                <path d="M90 70Q92.2 56 102 45" stroke-width="1.7"/>
+                <path d="M88.6 85.2C81.5 72 69 64 51 62.8" stroke-width="1.8"/>
+                <path d="M88 90H54" stroke-width="1.5"/>
+                <path d="M91.4 93.4C99.4 107 112 115.6 129.5 119.6" stroke-width="1.8"/>
+                <path d="M89.5 107.2Q84.5 122.8 69.2 134" stroke-width="1.7"/>
+                <path d="M90 76.5L95.2 87.6L101 90L95.2 92.4L90 103.5L83.8 92.4L78.4 90L83.8 87.6Z" fill="#f5f5f7" stroke="none"/>
+              </g>
+            </svg>
+          </div>
+
+          <dl class="sf-obs-specs">
+            <div>
+              <dt>ARCHITECTURE</dt>
+              <dd>Agent + Harness</dd>
+            </div>
+            <div>
+              <dt>DISTRIBUTION</dt>
+              <dd>闭源专用软件</dd>
+            </div>
+            <div>
+              <dt>VERIFIED OUTPUT</dt>
+              <dd>PNG · SVG · PDF</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="sf-vision" id="vision" aria-labelledby="vision-title">
+      <div class="sf-section-inner sf-split">
+        <div class="sf-split-left">
+          <h2 id="vision-title">为什么做专用 Agent + Harness？</h2>
+          <p class="sf-split-summary">通用对话框擅长起草灵感，但真实科研需要可追溯、可编辑、经得起审稿检验的确定性交付。</p>
+        </div>
+
+        <div class="sf-vision-list">
+          <article class="sf-vision-item">
+            <span class="sf-index">01</span>
+            <div>
+              <h3>从“画个大概”走向“可交付成品”</h3>
+              <p>学术图表不是概念配图。坐标刻度、误差线口径、统计分组、字号层级与色彩语义，每一处细节都直接关系到论文表达的严谨性。我们需要的是一套以代码和数据为唯一事实来源的执行系统。</p>
+            </div>
+          </article>
+
+          <article class="sf-vision-item">
+            <span class="sf-index">02</span>
+            <div>
+              <h3>Harness 决定结果下限与可信度</h3>
+              <p>相比依赖单次提示词碰运气，我们将核心工程投入在受控 Harness 上：拆解任务边界、管理真实数据输入、执行整图级独立核验与视觉差异比对，让 Agent 在明确约束内迭代修正。</p>
+            </div>
+          </article>
+
+          <article class="sf-vision-item">
+            <span class="sf-index">03</span>
+            <div>
+              <h3>以科研绘图切入，服务长期研究流</h3>
+              <p>先解决研究者高频且耗时的出版级绘图与图谱迁移难题，再结合早期测试者在真实课题中的反馈，逐步扩展面向文献、数据与论文交付的专用科研工具链。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="sf-engine" id="engine" aria-labelledby="engine-title">
+      <div class="sf-section-inner">
+        <div class="sf-engine-head">
+          <div>
+            <div class="sf-engine-meta">
+              <code class="sf-engine-id">scientific-figure-reconstruction</code>
+              <span class="sf-pill-closed">长期闭源 · 软件内置</span>
+            </div>
+            <h2 id="engine-title">内置核心绘图引擎</h2>
+          </div>
+          <p class="sf-engine-desc">
+            从论文原图与真实数据复刻可编辑科研图。按整图独立核验科学数值、视觉差异及 PNG、SVG、PDF 导出。
+          </p>
+        </div>
+
+        <ol class="sf-cap-grid">
+          <li class="sf-cap-item">
+            <span class="step-num">01</span>
+            <h3>原图与真实数据复刻</h3>
+            <p>读取参考论文原图与真实数据文件，以独立脚本重构整图，保留完整的代码与数据映射关系，避免不可编辑的位图生成。</p>
+          </li>
+          <li class="sf-cap-item">
+            <span class="step-num">02</span>
+            <h3>跨数据集视觉迁移</h3>
+            <p>提取目标期刊的版式网格、图例结构、配色方案与科学标注规范，无缝迁移至用户自己的独立实验数据。</p>
+          </li>
+          <li class="sf-cap-item">
+            <span class="step-num">03</span>
+            <h3>整图独立核验回路</h3>
+            <p>针对科学数值准确性与视觉排版差异执行整图级独立核验，主动排查刻度偏移、文字重叠、留白失衡与标注遗漏。</p>
+          </li>
+          <li class="sf-cap-item">
+            <span class="step-num">04</span>
+            <h3>出版级多格式导出</h3>
+            <p>同步输出高分辨率 <code>PNG</code> 及可编辑矢量 <code>SVG</code>、<code>PDF</code>，满足期刊投稿与后期精细排版需要。</p>
+          </li>
+        </ol>
+
+        <div class="sf-proof">
+          <div class="sf-proof-head">
+            <h3>阶段性公开实测 · 百图展</h3>
+            <a class="section-link" href="./#collection">
+              <span>查看全部 100 组案例</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M3.5 8h9M9 4.5L12.5 8 9 11.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+          <div class="sf-proof-strip">
+            <a class="sf-proof-card" href="./#case-018">
+              <span class="sf-proof-mat"><img src="media/018-t.webp" alt="No. 018 Aging Fly Cell Atlas 果蝇衰老单细胞图谱" loading="lazy" width="2360" height="1625"></span>
+              <span class="sf-proof-cap"><code>No. 018</code> · <em>Cell</em> · 果蝇衰老单细胞图谱</span>
+            </a>
+            <a class="sf-proof-card" href="./#case-042">
+              <span class="sf-proof-mat"><img src="media/042-t.webp" alt="No. 042 20CRv3 全球历史近地表气温距平图谱" loading="lazy" width="2360" height="1354"></span>
+              <span class="sf-proof-cap"><code>No. 042</code> · <em>Science Advances</em> · 全球近地表气温图谱</span>
+            </a>
+            <a class="sf-proof-card" href="./#case-062">
+              <span class="sf-proof-mat"><img src="media/062-t.webp" alt="No. 062 Morris 水迷宫空间导航轨迹与方向熵" loading="lazy" width="2160" height="1800"></span>
+              <span class="sf-proof-cap"><code>No. 062</code> · <em>Science Advances</em> · 水迷宫空间导航轨迹</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sf-program" id="program" aria-labelledby="program-title">
+      <div class="sf-section-inner">
+        <div class="section-head">
+          <h2 id="program-title">招募说明</h2>
+          <span class="results-count">COHORT 01 · 小规模定向邀请</span>
+        </div>
+
+        <div class="sf-program-grid">
+          <div class="sf-program-col">
+            <h3>我们在寻找</h3>
+            <ul>
+              <li>硕博研究生、博士后、高校及科研院所一线研究者</li>
+              <li>高频撰写学术论文、技术报告或需要复现顶刊图表的工程师</li>
+              <li>手头有真实绘图与数据分析任务，愿意提供具体、坦诚的缺陷与体验反馈</li>
+            </ul>
+          </div>
+
+          <div class="sf-program-col">
+            <h3>测试者权益</h3>
+            <ul>
+              <li>首批闭源内测版本体验资格（含内置 <code>scientific-figure-reconstruction</code> 引擎）</li>
+              <li>与开发团队直接对接真实课题场景，优先排期高频科研痛点</li>
+              <li>持续贡献有效反馈的「寻星者」将获得早期致谢署名及正式版优先权益</li>
+            </ul>
+          </div>
+
+          <div class="sf-program-col">
+            <h3>参与流程</h3>
+            <ol class="sf-timeline">
+              <li><strong>提交问卷</strong> — 留下研究方向、常用工具与联系渠道</li>
+              <li><strong>分批联系</strong> — 随内测批次按学科与使用场景定向发放邀请</li>
+              <li><strong>实测共创</strong> — 在真实任务中试用并反馈改进建议</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sf-apply" id="apply" aria-labelledby="apply-title">
+      <div class="sf-section-inner">
+        <div class="sf-apply-layout">
+          <div class="sf-apply-aside">
+            <h2 id="apply-title">申请成为寻星者</h2>
+            <p class="sf-apply-lead">
+              填写简要信息并留下联系方式，我们将在首批内测开放时按申请顺序与场景匹配度与您联系。
+            </p>
+            <dl class="sf-apply-facts">
+              <div>
+                <dt>预计耗时</dt>
+                <dd id="sf-est-time">约 2 分钟</dd>
+              </div>
+              <div>
+                <dt>软件形态</dt>
+                <dd>闭源科研专用 Agent + Harness</dd>
+              </div>
+              <div>
+                <dt>隐私承诺</dt>
+                <dd>联系方式仅用于内测邀请与必要回访，绝不公开展示或向第三方共享。</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="sf-apply-panel" id="sf-survey-host">
+            <!-- Populated by starfinder.js based on starfinder-config.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="footer-org" href="https://github.com/lab-GESTALT" target="_blank" rel="noopener noreferrer"><strong>GESTALT</strong></a>
+        <span>完形体实验室 · 寻星者测试计划</span>
+      </div>
+      <div class="footer-links">
+        <a href="./">百图展画廊</a>
+        <a href="https://github.com/lab-GESTALT" target="_blank" rel="noopener noreferrer">GitHub 组织</a>
+        <a href="#top">返回顶部</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

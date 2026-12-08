@@ -1151,6 +1151,22 @@
   }
   window.addEventListener('hashchange', openFromHash);
 
+  // Cursor-tracked optical glint on Starfinder entry controls
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    for (const node of document.querySelectorAll('[data-spotlight]')) {
+      node.addEventListener('pointermove', e => {
+        const rect = node.getBoundingClientRect();
+        if (!rect.width || !rect.height) return;
+        node.style.setProperty('--mx', `${(((e.clientX - rect.left) / rect.width) * 100).toFixed(1)}%`);
+        node.style.setProperty('--my', `${(((e.clientY - rect.top) / rect.height) * 100).toFixed(1)}%`);
+      });
+      node.addEventListener('pointerleave', () => {
+        node.style.setProperty('--mx', '50%');
+        node.style.setProperty('--my', '50%');
+      });
+    }
+  }
+
   // Boot
   renderSeriesIndex();
   initShowcase();

@@ -58,6 +58,19 @@
             <path d="M5 11L11 5M6.5 5H11v4.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>
         </a>
+        <a class="starfinder-pill" href="starfinder.html" data-spotlight>
+          <span class="sf-pill-beam" aria-hidden="true"></span>
+          <span class="sf-pill-inner">
+            <svg class="sf-pill-star" viewBox="0 0 16 16" aria-hidden="true">
+              <circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2.5 2.5" opacity="0.5"/>
+              <path d="M8 2.4L9.2 6.8L13.6 8L9.2 9.2L8 13.6L6.8 9.2L2.4 8L6.8 6.8Z" fill="currentColor"/>
+            </svg>
+            <span class="sf-pill-text">寻星者测试计划</span>
+            <svg class="sf-pill-arrow" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M5 11L11 5M6.5 5H11v4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </a>
       </nav>
     </div>
   </header>
@@ -116,6 +129,58 @@
           </div>
         </div>
       </div>
+    </section>
+
+    <section class="portal-band" aria-label="寻星者测试计划入口">
+      <a class="starfinder-portal" href="starfinder.html" data-spotlight>
+        <span class="portal-beam" aria-hidden="true"></span>
+        <span class="portal-surface">
+          <span class="portal-glow" aria-hidden="true"></span>
+          <svg class="portal-constellation" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs>
+              <pattern id="portal-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+                <circle cx="14" cy="14" r="0.75" fill="rgba(255,255,255,0.14)"/>
+              </pattern>
+            </defs>
+            <rect width="1200" height="220" fill="url(#portal-grid)"/>
+            <line x1="760" y1="0" x2="760" y2="220" stroke="rgba(255,255,255,0.06)"/>
+            <path d="M620 46v8M616 50h8" stroke="rgba(41,151,255,0.55)" stroke-width="1.2"/>
+            <path d="M708 164v6M705 167h6" stroke="rgba(255,255,255,0.38)" stroke-width="1.1"/>
+            <path d="M842 38v6M839 41h6" stroke="rgba(255,255,255,0.38)" stroke-width="1.1"/>
+            <circle cx="672" cy="94" r="1.6" fill="rgba(41,151,255,0.6)"/>
+            <g class="portal-astro" transform="translate(915 110)">
+              <g class="portal-astro-ring">
+                <circle r="138" fill="none" stroke="rgba(255,255,255,0.11)" stroke-dasharray="10 8 2 8"/>
+                <circle cx="0" cy="-138" r="2.6" fill="#2997ff"/>
+              </g>
+              <g class="portal-astro-hex" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.2">
+                <polygon points="-58,-100 58,-100 116,0 58,100 -58,100 -116,0"/>
+                <polygon points="-48,-83 48,-83 96,0 48,83 -48,83 -96,0" opacity="0.5"/>
+              </g>
+              <g class="portal-astro-star" fill="none" stroke="rgba(255,255,255,0.36)" stroke-width="1.4" stroke-linecap="round">
+                <path d="M0-92V92M0-30Q4-52 19-69M-2-8C-13-29-33-42-62-44M-3 0H-56M2 6C15 28 35 42 63 48M-1 28Q-9 53-33 70"/>
+                <path d="M0-18L7-3L16 0L7 3L0 18L-8 3L-16 0L-8-3Z" fill="rgba(245,245,247,0.45)" stroke="none"/>
+              </g>
+            </g>
+          </svg>
+
+          <span class="portal-copy">
+            <span class="portal-kicker">
+              <span class="portal-pulse" aria-hidden="true"></span>
+              <span>STARFINDER · EARLY ACCESS</span>
+            </span>
+            <strong class="portal-title">寻星者测试计划</strong>
+            <span class="portal-desc">面向科研人员的专用 Agent + Harness 闭源软件，内置本展同源可编辑绘图引擎。现招募首批早期测试者。</span>
+          </span>
+
+          <span class="portal-cta">
+            <span>了解构想并申请</span>
+            <svg viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M3.5 8h9M9 4.5L12.5 8 9 11.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </span>
+      </a>
     </section>
 
     <section class="method" id="method" aria-labelledby="method-title">
@@ -301,6 +366,7 @@
         <kbd>Esc</kbd> 关闭
       </p>
       <div class="footer-links">
+        <a href="starfinder.html">寻星者测试计划</a>
         <a href="https://github.com/lab-GESTALT/SFR-Preview" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
         <a href="#top">返回顶部</a>
       </div>

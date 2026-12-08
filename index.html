@@ -21,25 +21,31 @@
 
   <header class="mast" id="mast">
     <div class="mast-inner">
-      <a class="wordmark" href="#top" aria-label="GESTALT 百图展 首页">
-        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <polygon points="17.2,6.5 46.8,6.5 61.5,32 46.8,57.5 17.2,57.5 2.5,32" stroke-width="2.6"/>
-          <polygon points="19.6,10.6 44.4,10.6 56.7,32 44.4,53.4 19.6,53.4 7.3,32" stroke-width="1.35" opacity="0.42"/>
-          <path d="M27.4 19.3A13.5 13.5 0 0 0 27.4 44.7M36.6 19.3A13.5 13.5 0 0 1 36.6 44.7" stroke-width="1.25" opacity="0.28"/>
-          <path d="M32 7.5V56.5" stroke-width="2.5"/>
-          <path d="M32 23.2Q32.9 17.4 36.8 12.6" stroke-width="2.3"/>
-          <path d="M31.4 30C28.4 24.4 23.3 21.1 15.6 20.6" stroke-width="2.4"/>
-          <path d="M31.2 32H17" stroke-width="2.1"/>
-          <path d="M32.6 33.4C36 39 41.2 42.7 48.6 44.4" stroke-width="2.4"/>
-          <path d="M31.8 39.2Q29.7 45.8 23.2 50.6" stroke-width="2.3"/>
-          <path d="M32 26.2L34.3 31L36.7 32L34.3 33L32 37.8L29.2 33L27 32L29.2 31Z" fill="currentColor" stroke="none"/>
-        </svg>
-        <span class="brand-text">
+      <div class="wordmark">
+        <a class="brand-org" href="https://github.com/lab-GESTALT" target="_blank" rel="noopener noreferrer" aria-label="访问 lab-GESTALT GitHub 组织主页" title="访问 lab-GESTALT GitHub 主页">
+          <svg class="brand-mark" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <g class="mark-hex">
+              <polygon points="17.2,6.5 46.8,6.5 61.5,32 46.8,57.5 17.2,57.5 2.5,32" stroke-width="2.6"/>
+              <polygon points="19.6,10.6 44.4,10.6 56.7,32 44.4,53.4 19.6,53.4 7.3,32" stroke-width="1.35" opacity="0.42"/>
+            </g>
+            <g class="mark-orbit">
+              <path d="M27.4 19.3A13.5 13.5 0 0 0 27.4 44.7M36.6 19.3A13.5 13.5 0 0 1 36.6 44.7" stroke-width="1.3" opacity="0.32"/>
+            </g>
+            <g class="mark-star">
+              <path d="M32 7.5V56.5" stroke-width="2.5"/>
+              <path d="M32 23.2Q32.9 17.4 36.8 12.6" stroke-width="2.3"/>
+              <path d="M31.4 30C28.4 24.4 23.3 21.1 15.6 20.6" stroke-width="2.4"/>
+              <path d="M31.2 32H17" stroke-width="2.1"/>
+              <path d="M32.6 33.4C36 39 41.2 42.7 48.6 44.4" stroke-width="2.4"/>
+              <path d="M31.8 39.2Q29.7 45.8 23.2 50.6" stroke-width="2.3"/>
+              <path d="M32 26.2L34.3 31L36.7 32L34.3 33L32 37.8L29.2 33L27 32L29.2 31Z" fill="currentColor" stroke="none"/>
+            </g>
+          </svg>
           <span class="brand-name">GESTALT</span>
-          <span class="brand-sep" aria-hidden="true"></span>
-          <span class="brand-sub">Figure Atlas</span>
-        </span>
-      </a>
+        </a>
+        <span class="brand-sep" aria-hidden="true"></span>
+        <a class="brand-sub" href="#top" aria-label="返回百图展顶部">Figure Atlas</a>
+      </div>
 
       <nav class="mast-nav" aria-label="主导航">
         <a href="#method">绘制流程</a>
@@ -61,7 +67,7 @@
       <div class="hero-inner">
         <div class="hero-copy">
           <h1 id="site-title">
-            <span class="title-main">百图展</span>
+            <span class="title-line"><span class="title-main">百图展</span><sup class="title-count" aria-label="共 100 组">100</sup></span>
             <span class="title-companion">科研绘图图谱集</span>
           </h1>
           <p class="hero-lead">
@@ -114,9 +120,9 @@
 
     <section class="method" id="method" aria-labelledby="method-title">
       <div class="method-inner">
-        <div class="section-head method-head">
+        <div class="method-intro">
           <h2 id="method-title">绘制流程</h2>
-          <p class="method-summary">展品由科研绘图 Skill 驱动代码生成，将参考图谱的视觉结构复用于新数据。</p>
+          <p class="method-summary">展品由科研绘图 Skill 驱动代码生成，将参考图谱的视觉结构复用于全新数据。</p>
         </div>
 
         <ol class="method-steps">
@@ -284,7 +290,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <strong>GESTALT</strong>
+        <a class="footer-org" href="https://github.com/lab-GESTALT" target="_blank" rel="noopener noreferrer"><strong>GESTALT</strong></a>
         <span>Figure Atlas · 百图展</span>
       </div>
       <p class="footer-keys" aria-label="快捷键">
